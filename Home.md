@@ -1,4 +1,4 @@
-**Basics for remote work with Java**
+**Basics for remote work with Java**<br/>
 ***What you will need***<br/>
 -Java EE IDE (Eclipse preferable)<br/>
 -Tomcat 9 (must be downloaded) and/or Glassfish(can be installed in Eclipse)<br/>
