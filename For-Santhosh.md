@@ -2,7 +2,7 @@
 ***What you will need***<br/>
 -Java EE IDE (Eclipse preferable)<br/>
 -Tomcat 9 (must be downloaded) and/or Glassfish(can be installed in Eclipse)<br/>
--MySQL Database Management System<br/>
+-MySQL Database Management System [Download](https://dev.mysql.com/downloads/windows/installer/5.7.html)<br/>
 
 ***Understanding the purpose of those technologies:*** <br/>
 I reall like the videos of JavaBrains. I would recommend to watch the first 13 Videos of his REST series on Youtube and also his Videos on Soap Webservices.<br/>
